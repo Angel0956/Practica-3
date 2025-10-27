@@ -1,0 +1,212 @@
+/* Custom CSS for Object Detection App */
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Custom Cards */
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Video Section */
+#video-container {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#video-stream {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Detection Results */
+.detection-badge {
+    font-size: 1.2rem;
+    padding: 10px 15px;
+}
+
+/* Upload Section */
+#image-preview img {
+    max-height: 300px;
+    object-fit: contain;
+}
+
+/* Animation for counters */
+.counter-animation {
+    animation: pulse 0.5s ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Loading Spinner */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* Responsive Video */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 50vh;
+        text-align: center;
+    }
+    
+    .hero-section .display-4 {
+        font-size: 2rem;
+    }
+    
+    #video-container {
+        padding: 10px;
+        min-height: 250px;
+    }
+}
+
+/* Status Indicators */
+.status-online {
+    color: #28a745;
+    animation: blink 2s infinite;
+}
+
+.status-offline {
+    color: #dc3545;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0.5; }
+}
+
+/* Object Detection Boxes */
+.detection-box {
+    position: absolute;
+    border: 2px solid;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(2px);
+}
+
+.detection-box.face {
+    border-color: #007bff;
+}
+
+.detection-box.helmet {
+    border-color: #28a745;
+}
+
+.detection-box.phone {
+    border-color: #ffc107;
+}
+
+/* Results Grid */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+}
+
+/* Button Styles */
+.btn-custom {
+    border-radius: 25px;
+    padding: 10px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Alert Styles */
+.alert-detection {
+    border-left: 4px solid #007bff;
+    background: linear-gradient(90deg, rgba(0,123,255,0.1), transparent);
+}
+
+/* Navigation */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Statistics Cards */
+.stats-card {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border: none;
+    border-radius: 15px;
+}
+
+.stats-card .card-body {
+    padding: 2rem;
+}
+
+/* Form Styling */
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Image Upload Drag & Drop */
+.upload-area {
+    border: 2px dashed #dee2e6;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #667eea;
+    background: rgba(102, 126, 234, 0.05);
+}
+
+.upload-area.drag-over {
+    border-color: #28a745;
+    background: rgba(40, 167, 69, 0.1);
+}
+
+/* Dark Theme Support */
+@media (prefers-color-scheme: dark) {
+    .card {
+        background: #2d3748;
+        border-color: #4a5568;
+    }
+    
+    .bg-light {
+        background: #1a202c !important;
+    }
+}
