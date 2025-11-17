@@ -1,0 +1,13 @@
+{
+  "fecha": "17/11/2025 17:08:21",
+  "resultado": "EXITOSO",
+  "fallas": 0,
+  "tipos_pruebas": [
+    "Pruebas Unitarias - Modelos",
+    "Pruebas Unitarias - Vistas",
+    "Pruebas de Integración",
+    "Pruebas Funcionales",
+    "Pruebas de Rendimiento",
+    "Pruebas de Seguridad"
+  ]
+}
